@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Lawal Mankchoud — CV</title>
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/Inter-Regular.otf)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/Inter-SemiBold.otf)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/Inter-Bold.otf)}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,sans-serif;font-size:9.1pt;line-height:1.38;color:#111;padding:36px 54px 0 40px}
+a{color:#4a52e0;text-decoration:underline}
+h1{font-size:22pt;margin:0;color:#5560f0;font-weight:700;letter-spacing:-.2px}
+.role{font-size:10.5pt;margin-top:5px}
+.sub{font-size:8.6pt;margin-top:6px;color:#222}
+.contact{font-size:8pt;margin-top:6px}.contact span{margin-right:12px}
+hr.top{border:0;border-top:1px solid #5560f0;margin:9px 0 12px}
+h2{font-size:8.6pt;color:#5560f0;font-weight:600;margin:12px 0 7px;display:flex;align-items:center;gap:8px;letter-spacing:.2px}
+h2:after{content:"";flex:1;border-top:1px solid #c9cdf5}
+.row{display:flex;justify-content:space-between;align-items:baseline}
+.t{font-weight:700}.d{font-size:8.3pt;color:#555}
+.org{color:#4a52e0;font-size:8.3pt}
+.proj{font-weight:700;margin:9px 0 2px}
+ul{margin:0;padding-left:15px}li{margin:1.5px 0}
+.pill{display:inline-block;border:1px solid #5560f0;border-radius:10px;padding:0 6px;margin:0 3px 3px 0;font-size:8pt}
+.cat{font-weight:700;font-size:8.3pt;margin:5px 0 2px}
+.sm{font-size:8.3pt;color:#444}
+.pb{break-before:page;padding-top:30px}
+.item{margin-bottom:7px}
+</style></head><body>
+<h1>Lawal Mankchoud</h1>
+<div class="role">Ingénieur Cloud &amp; DevOps | Cloud Security | DevSecOps</div>
+<div class="sub">Recherche d'une alternance · rythme 1 semaine école / 3 semaines entreprise</div>
+<div class="contact"><span>✉ <a href="mailto:lawalremi20@gmail.com">lawalremi20@gmail.com</a></span><span>⌖ Paris, France</span><span>in <a href="https://www.linkedin.com/in/lawal-mankchoud">linkedin.com/in/lawal-mankchoud</a></span><span><a href="https://github.com/mankchoud">github.com/mankchoud</a></span><br><a href="https://m-lawal-portfolio.vercel.app/">m-lawal-portfolio.vercel.app</a></div>
+<hr class="top">
+<h2 style="margin-top:0">PROFIL</h2>
+<div>Ingénieur Cloud et DevOps orienté sécurité, je conçois, sécurise et automatise des infrastructures cloud fiables. Je pratique la culture DevOps et je maîtrise la gestion des accès, l'Infrastructure as Code, les pipelines CI/CD et la supervision. Je recherche une alternance en Cloud / DevOps (Mastère SRC, ESGI Paris).</div>
+<h2>EXPÉRIENCE PROFESSIONNELLE</h2>
+<div class="row"><span class="t">Ingénieur Cloud et Infrastructure</span><span class="d">05/01/2026 – 30/06/2026</span></div>
+<div class="org">ITSICS-Consulting (société de services managés, MSP) · Télétravail</div>
+<div class="proj">Plateforme MSP : osTicket, Snipe-IT et AWX en architecture trois niveaux</div>
+<ul><li><b>Objectif :</b> fournir à un MSP les outils pour gérer ses clients séparément : support, inventaire et automatisation des postes.</li>
+<li><b>Choix :</b> une organisation par client dans chaque application, accès fédéré Okta, trois niveaux (EC2 ou K3s, RDS, S3), trois domaines par application, AWX sur K3s avec certificats automatiques (cert-manager, DNS-01 via Route 53), base de données partagée pour limiter les coûts.</li>
+<li><b>Résultat :</b> trois applications en production, gestion multi-clients indépendante, le tout documenté.</li>
+<li><b>Stack :</b> AWS (EC2, RDS, S3, Route 53), Okta, K3s, Traefik, cert-manager, osTicket, Snipe-IT, AWX.</li></ul>
+<div class="proj">Architecture sécurisée : Cloudflare, reverse proxy Nginx et IP Elastic unique</div>
+<ul><li><b>Objectif :</b> sécuriser l'accès aux applications et au dépôt de fichiers, et réduire le coût des adresses IP publiques.</li>
+<li><b>Choix :</b> Cloudflare (WAF, limitation de débit, Access) devant un reverse proxy unique (TLS, mTLS, flux SFTP, bastion SSH), une seule IP Elastic, listes d'IP Cloudflare synchronisées par Lambda et EventBridge, backends sans IP publique.</li>
+<li><b>Résultat :</b> un point d'entrée unique et protégé, moins d'adresses IP publiques à payer.</li>
+<li><b>Stack :</b> Cloudflare, Nginx, mTLS, AWS (EC2, Elastic IP, Security Groups, Lambda, EventBridge).</li></ul>
+<div class="proj">Supervision de l'infrastructure AWS avec CloudWatch</div>
+<ul><li><b>Objectif :</b> surveiller la plateforme et alerter rapidement, avec un coût de supervision maîtrisé.</li>
+<li><b>Choix :</b> 21 alarmes en 5 blocs, notifications SNS, métriques personnalisées par script planifié, métriques Route 53 suivies en us-east-1.</li>
+<li><b>Résultat :</b> supervision complète, documentée et économique.</li>
+<li><b>Stack :</b> AWS (CloudWatch, SNS, Route 53), Bash, cron.</li></ul>
+<div class="proj">Serveur SFTP cloud : dépôt de fichiers vers S3 et diffusion HTTPS</div>
+<ul><li><b>Objectif :</b> permettre à des utilisateurs non techniques de publier des fichiers avec n'importe quel client SFTP, en HTTPS et pour un coût quasi nul.</li>
+<li><b>Choix :</b> Mountpoint for S3 avec rôle IAM inter-comptes (sans clé d'accès), bucket privé, CloudFront (OAC), CloudFront Function pour l'aperçu des PDF.</li>
+<li><b>Résultat :</b> aucun accès AWS pour le personnel, bucket jamais public, guide complet livré.</li>
+<li><b>Stack :</b> AWS (S3, CloudFront, IAM), SFTP, Mountpoint for S3, CloudFront Functions.</li></ul>
+<div class="row" style="margin-top:12px"><span class="t">Technicien Maintenance Informatique et Réseau (stage)</span><span class="d">04/2025 – 08/2025</span></div>
+<div class="org">Smartland Africa · Cotonou, Bénin</div>
+<ul style="margin-top:3px"><li>Configuration de zones Wi-Fi avec paiement des tickets par mobile money.</li><li>Maintenance matérielle et logicielle ; dépannage des problèmes réseau.</li></ul>
+
+<div class="pb">
+<h2 style="margin-top:0">FORMATION</h2>
+<div class="item"><div class="row"><span class="t">Mastère Systèmes, Réseaux et Cloud (SRC), en alternance</span><span class="d">09/2026 – Présent</span></div><div class="org">ESGI Paris · titre RNCP36296</div></div>
+<div class="item"><div class="row"><span class="t">Master Systèmes, Réseaux et Cloud Computing (SRC)</span><span class="d">10/2025 – 07/2026</span></div><div class="org">ESGIS Bénin</div></div>
+<div class="item"><div class="row"><span class="t">Licence (Bac+3), Technologies de l'Information et de la Communication</span><span class="d">2020 – 2023</span></div><div class="org">Université IRGIB Africa</div></div>
+<div class="item"><div class="row"><span class="t">West African Senior School Certificate (WASSCE), Sciences</span><span class="d">2019 – 2020</span></div><div class="org">Cotonou International School, Bénin</div></div>
+<h2>CERTIFICATIONS ET FORMATIONS</h2>
+<div class="item"><div class="row"><span class="t">TOEFL iBT — 81/120</span><span class="d">Avr 2025</span></div><div class="sm">ETS · Reading 19, Listening 22, Speaking 19, Writing 21</div></div>
+<div class="item"><div class="row"><span class="t">Huawei Seeds for the Future</span><span class="d">Nov 2022</span></div><div class="sm">Huawei</div></div>
+<div class="item"><div class="row"><span class="t">Formation Cisco CCNA</span><span class="d">Juil 2023</span></div><div class="sm">Alphorm</div></div>
+<div class="item"><div class="row"><span class="t">Formation Linux LPIC</span><span class="d">Juil 2023</span></div><div class="sm">Alphorm</div></div>
+<div class="item"><div class="row"><span class="t">Nagios Monitoring</span><span class="d">Déc 2024</span></div><div class="sm">Udemy</div></div>
+<h2>COMPÉTENCES</h2>
+<div class="cat">Cloud</div><span class="pill">AWS</span><span class="pill">EC2</span><span class="pill">S3</span><span class="pill">RDS</span><span class="pill">CloudFront</span><span class="pill">Route 53</span><span class="pill">CloudWatch</span><span class="pill">Lambda</span><span class="pill">IAM</span><span class="pill">Azure</span>
+<div class="cat">Infrastructure as Code, CI/CD, conteneurs</div><span class="pill">Terraform</span><span class="pill">Ansible</span><span class="pill">GitHub Actions</span><span class="pill">Docker</span><span class="pill">Kubernetes (K3s)</span><span class="pill">Git</span>
+<div class="cat">Sécurité</div><span class="pill">IAM et moindre privilège</span><span class="pill">Sécurité réseau</span><span class="pill">Cloudflare</span><span class="pill">mTLS</span><span class="pill">MFA</span><span class="pill">Fédération d'identité / SSO (Okta)</span><span class="pill">Trivy</span><span class="pill">Gitleaks</span><span class="pill">tfsec</span><span class="pill">Réponse aux incidents</span>
+<div class="cat">Réseau, systèmes et supervision</div><span class="pill">Nginx (reverse proxy)</span><span class="pill">Linux</span><span class="pill">Mountpoint for S3</span><span class="pill">CloudWatch</span><span class="pill">Nagios</span>
+<div class="cat">Données et scripts</div><span class="pill">Python</span><span class="pill">Bash</span>
+<h2>LANGUES</h2>
+<div><b>Anglais</b> — Natif · <b>Français</b> — Courant</div>
+</div></body></html>
