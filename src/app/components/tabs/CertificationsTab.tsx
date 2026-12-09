@@ -20,31 +20,7 @@ const items: Item[] = [
         detail: tr("Score 81 / 120 (Reading 19, Listening 22, Speaking 19, Writing 21)",
                    "Score 81 / 120 (Reading 19, Listening 22, Speaking 19, Writing 21)"),
     },
-    {
-        name: tr("CCNA (training course)", "CCNA (formation)"),
-        issuer: "Alphorm",
-        kind: "training",
-        detail: tr("Networking fundamentals: routing, switching, IP addressing.",
-                   "Fondamentaux réseau : routage, commutation, adressage IP."),
-    },
-    {
-        name: tr("LPIC (training course)", "LPIC (formation)"),
-        issuer: "Alphorm",
-        kind: "training",
-        detail: tr("Linux system administration.", "Administration système Linux."),
-    },
-    {
-        name: tr("Nagios Monitoring", "Supervision avec Nagios"),
-        issuer: "Udemy",
-        kind: "training",
-        detail: tr("Infrastructure monitoring and alerting.", "Supervision d'infrastructure et alertes."),
-    },
-    {
-        name: tr("Seeds for the Future", "Seeds for the Future"),
-        issuer: "Huawei",
-        kind: "training",
-        detail: tr("Programme completion.", "Programme suivi jusqu'à son terme."),
-    },
+    
 ];
 
 export default function CertificationsTab() {
