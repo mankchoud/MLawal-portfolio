@@ -19,9 +19,8 @@ EXPECTED_LINKS = {
     "https://github.com/mankchoud",
     "https://m-lawal-portfolio.vercel.app/",
 }
-MUST_CONTAIN = ["alternance"]
-MUST_NOT_CONTAIN = ["stage alterné"]
-
+MUST_CONTAIN = ["alternance", "convention de stage alterné"]
+MUST_NOT_CONTAIN = ["un stage alterné"]
 
 def build(pdf_path: Path) -> None:
     from playwright.sync_api import sync_playwright
