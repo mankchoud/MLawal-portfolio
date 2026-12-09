@@ -10,9 +10,9 @@ const experiences = [
     {
         role: tr("Cloud & Infrastructure Engineer", "Ingénieur Cloud et Infrastructure"),
         company: "ITSICS-Consulting",
-        location: tr("Remote (managed service provider)", "Télétravail (société de services managés)"),
+        location: tr(" (managed service provider)", " (société de services managés)"),
         initials: "ITS",
-        date: tr("5 Jan – 30 Jun 2026", "5 janv. – 30 juin 2026"),
+        date: tr("5 Sept 2025 – 30 Jun 2026", "5 sept. 2025 – 30 juin 2026"),
         caseStudies: true,
         tasks: [
             tr("MSP platform: deployed osTicket (ticketing), Snipe-IT (inventory) and AWX on K3s (patching and automation) in a three-tier architecture on AWS, with one organisation per customer and Okta federated access.",
@@ -28,8 +28,8 @@ const experiences = [
     },
     {
         role: tr("Computer & Network Maintenance Technician (Internship)", "Technicien Maintenance Informatique et Réseau (stage)"),
-        company: "Smartland Africa",
-        location: tr("Bénin (on-site)", "Bénin (sur site)"),
+        company: "Smartland ",
+        location: tr(" (on-site)", " (sur site)"),
         initials: "SA",
         date: tr("Apr – Aug 2025", "Avr. – août 2025"),
         tasks: [
@@ -59,8 +59,8 @@ const education = [
     },
     {
         degree: tr("Master 1 – Systems, Networks and Cloud (SRC)", "Mastère 1 – Systèmes, Réseaux et Cloud (SRC)"),
-        school: "ESGIS Bénin",
-        location: tr("Cotonou, Benin", "Cotonou, Bénin"),
+        school: "ESGIS ",
+        location: tr(""),
         date: tr("Oct 2025 – Jul 2026", "Oct. 2025 – juil. 2026"),
         points: [
             tr("Advanced systems, networks and cloud computing.", "Systèmes, réseaux et cloud computing avancés."),
@@ -70,8 +70,8 @@ const education = [
     {
         degree: tr("Bachelor's (Bac+3) – Information and Communication Technologies (TIC)",
                    "Licence (Bac+3) – Technologies de l'Information et de la Communication (TIC)"),
-        school: "Université IRGIB Africa",
-        location: tr("Cotonou, Benin", "Cotonou, Bénin"),
+        school: "Université IRGIB ",
+        location: tr(""),
         date: tr("2020 – 2023"),
         points: [
             tr("Information systems fundamentals, networks and system administration.",
@@ -79,16 +79,7 @@ const education = [
             tr("Technical problem solving.", "Résolution de problèmes techniques."),
         ],
     },
-    {
-        degree: tr("West African Senior School Certificate (WASSCE)", "West African Senior School Certificate (WASSCE)"),
-        school: "Cotonou International School",
-        location: tr("Cotonou, Benin", "Cotonou, Bénin"),
-        date: tr("2019 – 2020"),
-        points: [
-            tr("Bilingual (English / French) scientific secondary education.",
-               "Parcours scientifique bilingue (anglais / français)."),
-        ],
-    },
+    
 ];
 
 export default function ExperienceTab() {
