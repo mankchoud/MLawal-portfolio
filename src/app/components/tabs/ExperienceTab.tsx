@@ -12,7 +12,7 @@ const experiences = [
         company: "ITSICS-Consulting",
         location: tr(" (managed service provider)", " (société de services managés)"),
         initials: "ITS",
-        date: tr("5 Sept 2025 – 30 Jun 2026", "5 janv. – 30 juin 2026"),
+        date: tr("5 Sept 2025 – 30 Jun 2026", "5 sept. 2025 – 30 juin 2026"),
         caseStudies: true,
         tasks: [
             tr("MSP platform: deployed osTicket (ticketing), Snipe-IT (inventory) and AWX on K3s (patching and automation) in a three-tier architecture on AWS, with one organisation per customer and Okta federated access.",
